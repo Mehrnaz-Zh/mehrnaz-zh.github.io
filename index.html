@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*find any p that is a child of >body>*/
+        /*and then, apply the style*/
+
+        body > p {
+            background-color: yellow;
+        }
+
+        footer > p {
+            background-color: cyan;
+        }
+
+        footer {
+            border:1px solid black;
+        }
+        
+
+        /*affects paragraph 5 & 8*/
+        /*
+        main >p {
+            background-color: magenta;
+        }
+*/
+        /*affects paragraphs 6 & 7*/
+/*
+        div>p {
+            background-color: blueviolet;
+        }
+*/
+ main p {
+    background-color: magenta;
+    color: white;
+ }
+
+ 
+    </style>
+</head>
+<body>
+<main>
+    <p>Paragraph 5</p>
+    <div>
+        <p>Paragraph 6</p>
+        <ul>
+            <li>
+                <p>List Item #1</p>
+            </li>
+            <li>
+                <p>List Item #2</p>
+            </li>
+        </ul>
+        <p>Paragraph 7</p>
+    </div>
+    <p>Paragraph 8</p>
+</main>
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+    <p>Paragraph 3</p>
+    <footer>
+        <p>Paragraph 4</p>
+    </footer>
+    
+    
+    
+</body>
+</html>
